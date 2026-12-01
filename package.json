@@ -99,7 +99,7 @@
     "@controlplane/benchmark": "workspace:*",
     "@controlplane/contracts": "workspace:*",
     "@controlplane/controlplane": "workspace:*",
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@playwright/test": "^1.65.0",
     "@types/node": "^26.6.6",
