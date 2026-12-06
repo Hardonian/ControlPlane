@@ -149,7 +149,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   create-release:
-    needs: [publish-typescript, publish-python, publish-go]
+    needs: [generate-sdks, publish-typescript, publish-python, publish-go]
     runs-on: ubuntu-latest
     steps:
       - name: Create GitHub Release
