@@ -99,8 +99,8 @@ importers:
         specifier: ^25.0.9
         version: 25.0.9(typescript@5.9.3)
       tsx:
-        specifier: ^4.7.0
-        version: 4.23.15
+        specifier: ^4.23.16
+        version: 4.23.16
       turbo:
         specifier: ^2.11.13
         version: 2.11.13
@@ -124,8 +124,8 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       tsx:
-        specifier: ^4.7.0
-        version: 4.23.15
+        specifier: ^4.23.16
+        version: 4.23.16
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -159,7 +159,7 @@ importers:
         version: 8.57.1
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(tsx@4.23.15)(typescript@5.9.3)
+        version: 9.0.0(tsx@4.23.16)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -208,7 +208,7 @@ importers:
         version: 8.57.1
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(tsx@4.23.15)(typescript@5.9.3)
+        version: 9.0.0(tsx@4.23.16)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -230,7 +230,7 @@ importers:
         version: 8.57.1
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(tsx@4.23.15)(typescript@5.9.3)
+        version: 9.0.0(tsx@4.23.16)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -389,7 +389,7 @@ importers:
         version: 8.57.1
       tsup:
         specifier: ^9.0.0
-        version: 9.0.0(tsx@4.23.15)(typescript@5.9.3)
+        version: 9.0.0(tsx@4.23.16)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -2122,7 +2122,7 @@ packages:
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
-      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)
+      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.16)
     dev: true
 
   /@vitest/spy@5.1.2:
@@ -4242,7 +4242,7 @@ packages:
       playwright-core: 1.66.0
     dev: true
 
-  /postcss-load-config@6.0.1(tsx@4.23.15):
+  /postcss-load-config@6.0.1(tsx@4.23.16):
     resolution: {integrity: sha512-oPtTM4oerL+UXmx+93ytZVN82RrlY/wPUV8IeDxFrzIjXOLF1pN+EmKPLbubvKHT2HC20xXsCAH2Z+CKV6Oz/g==}
     engines: {node: '>= 18'}
     peerDependencies:
@@ -4261,7 +4261,7 @@ packages:
         optional: true
     dependencies:
       lilconfig: 3.1.4
-      tsx: 4.23.15
+      tsx: 4.23.16
     dev: true
 
   /postcss@8.5.35:
@@ -4966,7 +4966,7 @@ packages:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
     dev: true
 
-  /tsup@9.0.0(tsx@4.23.15)(typescript@5.9.3):
+  /tsup@9.0.0(tsx@4.23.16)(typescript@5.9.3):
     resolution: {integrity: sha512-DHgb0bfo2gFKybOa8dRFMiHSqzWWhMkfNK0f902VVquWQtDBWExNgidHszjjDKaFd12pWPgzumpWf9nGr3gzFg==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
@@ -4994,7 +4994,7 @@ packages:
       joycon: 3.1.1
       obug: 3.0.0
       picocolors: 1.1.1
-      postcss-load-config: 6.0.1(tsx@4.23.15)
+      postcss-load-config: 6.0.1(tsx@4.23.16)
       resolve-from: 5.0.0
       rollup: 4.64.12
       source-map-js: 1.2.2
@@ -5009,8 +5009,8 @@ packages:
       - yaml
     dev: true
 
-  /tsx@4.23.15:
-    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
+  /tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
     dependencies:
@@ -5163,7 +5163,7 @@ packages:
     engines: {node: '>=18.12.0'}
     dev: true
 
-  /vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15):
+  /vite@8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.16):
     resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
@@ -5213,7 +5213,7 @@ packages:
       postcss: 8.5.35
       rolldown: 1.5.0
       tinyglobby: 0.2.17
-      tsx: 4.23.15
+      tsx: 4.23.16
     optionalDependencies:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
@@ -5273,7 +5273,7 @@ packages:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.15)
+      vite: 8.4.4(@types/node@26.6.11)(esbuild@0.28.2)(tsx@4.23.16)
       why-is-node-running: 3.2.1
     transitivePeerDependencies:
       - msw
